@@ -1,26 +1,32 @@
 {
   "formatVersion": 1,
   "product": "@mediafranca/pictos-api-schema",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "mode": "committed",
   "source": {
     "repository": "https://github.com/hspencer/pictos-net",
-    "commit": "3945e2a45dc3e9cd93f23038a968b7d3cd55ec77",
+    "commit": "37159c7be13255080f9aa154ac2197a4c5af33c2",
     "path": "schemas/pictos-api-schema",
     "dirty": false
   },
-  "contentHash": "587827d3a848fd27d77324f272404c49bb03461513908ced6432fbd56e30c213",
+  "contentHash": "26e4c1db53e98cf32a91a282113782451bc2ed570202f31c8ad7350ef4500ad4",
   "files": [
     {
+      "path": "FROZEN_RELEASES.json",
+      "sha256": "67a82ea4b268915c8327b89df766f35de469668f61d6bf3bb517e419336d80b0",
+      "size": 594,
+      "executable": false
+    },
+    {
       "path": "LICENSE",
-      "sha256": "b104ba20d51a980a97004f3c0665637cbe8b566964b19db8e1960140114ef32e",
-      "size": 771,
+      "sha256": "5eebefd3682e32d661f307a28539b304e5e52fb1eb33ba214e61d7a57663e4f0",
+      "size": 18659,
       "executable": false
     },
     {
       "path": "README.md",
-      "sha256": "f5e3a594033c93ee2430f52c0aeb804c51c57ff443e9ce7536352299f94122b7",
-      "size": 2097,
+      "sha256": "afffe5d0c7efc873a4a3529cd5bae3287afd454526805879cc3bc31a5088ba58",
+      "size": 4372,
       "executable": false
     },
     {
@@ -31,8 +37,8 @@
     },
     {
       "path": "examples/componer.response.json",
-      "sha256": "a80d0a5efba97df05d4c29c0f6804e8da461b9bead60cb3eb32f2401b2417693",
-      "size": 1757,
+      "sha256": "e8a87ee97f3d20712a8d72d60ffd12f48aa903b602fe3866ec18b7f9fc05a37f",
+      "size": 1739,
       "executable": false
     },
     {
@@ -43,8 +49,8 @@
     },
     {
       "path": "examples/comprender.response.json",
-      "sha256": "5920f6798a13fe44953cc6e087a7e2618b3d7018ed5a676a31cd2d6a96b6c964",
-      "size": 2035,
+      "sha256": "a344017c9759025c1b02e4c1eb0a2da26b997d2599761a6273cfe9c607792f08",
+      "size": 2017,
       "executable": false
     },
     {
@@ -73,7 +79,7 @@
     },
     {
       "path": "package.json",
-      "sha256": "781944819c78b07f1f00d7dcd83e3fbecb3783792dc30dd47b7f9d6e90f4320a",
+      "sha256": "ed3e7eb67c4ab94e3a93808c04327ced75221069a55e2ff0486182a55309ffd6",
       "size": 413,
       "executable": false
     },
@@ -90,6 +96,12 @@
       "executable": false
     },
     {
+      "path": "pictos-api-componer-request-1.1.0.schema.json",
+      "sha256": "3acc88de5c7a84485f7c908a862347b5e9df64fbc3428a641c4eb4933651dbd1",
+      "size": 1377,
+      "executable": false
+    },
+    {
       "path": "pictos-api-componer-response-1.0.0.schema.json",
       "sha256": "f1c8dad9d6f647eec132e5f2dc79c5c8a0a3c6bed7980fb276e810a5abbc35b5",
       "size": 1168,
@@ -99,6 +111,12 @@
       "path": "pictos-api-comprender-request-1.0.0.schema.json",
       "sha256": "c58865f0fd7eecd2301f78298888c206b3c6999bf4d3a21259fb70a6a540e6d1",
       "size": 2011,
+      "executable": false
+    },
+    {
+      "path": "pictos-api-comprender-request-1.1.0.schema.json",
+      "sha256": "f1b167f7f706301374a3627f3009cd955984e290781df83fa7092c480efaada4",
+      "size": 1997,
       "executable": false
     },
     {
